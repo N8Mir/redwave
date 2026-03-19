@@ -1,0 +1,171 @@
+{
+  "ais": [
+    {
+      "name": "Supine Hamstring",
+      "equip": "Strap",
+      "file": "ais_01_hamstring.mp4",
+      "setup": "Lie on your back. Loop strap around ball of foot. Leg straight toward ceiling.",
+      "cues": [
+        "Dorsiflex the foot — toes toward shin",
+        "Keep the knee locked straight",
+        "Exhale slowly on every hold"
+      ]
+    },
+    {
+      "name": "Adductor",
+      "equip": "Strap",
+      "file": "ais_02_adductor.mp4",
+      "setup": "Same position — leg crosses body toward opposite shoulder, strap in hand.",
+      "cues": [
+        "Toes pointed toward ceiling",
+        "Don't let the hip rotate or lift",
+        "Long slow exhale as you hold"
+      ]
+    },
+    {
+      "name": "Figure-4 Glute",
+      "equip": "Strap",
+      "file": "ais_03_figure4.mp4",
+      "setup": "On your back. Cross ankle over opposite knee. Thread strap around the thigh.",
+      "cues": [
+        "Press the knee away from your body",
+        "Keep your spine neutral — don't curl",
+        "Breathe deep into the hip"
+      ]
+    },
+    {
+      "name": "Hip Flexor",
+      "equip": "Strap",
+      "file": "ais_04_hipflexor.mp4",
+      "setup": "Half-kneeling. Back knee on ground, strap looped around back ankle.",
+      "cues": [
+        "Tuck the pelvis under — posteriorly",
+        "Don't lean forward at the torso",
+        "Squeeze the glute of the back leg"
+      ]
+    },
+    {
+      "name": "Prone Quad",
+      "equip": "Strap",
+      "file": "ais_05_quad.mp4",
+      "setup": "Face down. Strap around ankle. Pull heel toward glute.",
+      "cues": [
+        "Keep both hip bones on the floor",
+        "Squeeze the glute of the working leg",
+        "Breathe steady — don't hold your breath"
+      ]
+    },
+    {
+      "name": "IT Band Crossover",
+      "equip": "Strap",
+      "file": "ais_06_itband.mp4",
+      "setup": "On your back. Leg crosses midline with slight internal rotation, strap on foot.",
+      "cues": [
+        "Keep the foot dorsiflexed",
+        "Let the hip follow the leg across",
+        "Slow exhale as you hold — no forcing"
+      ]
+    },
+    {
+      "name": "Standing Hamstring",
+      "equip": "Stall Bar",
+      "file": "ais_07_standham.mp4",
+      "setup": "Standing at stall bar. Heel elevated on a bar or bench, leg straight.",
+      "cues": [
+        "Hinge from the hip — not the waist",
+        "Keep your chest tall and open",
+        "Push the heel down lightly as you hold"
+      ]
+    },
+    {
+      "name": "Calf Seated",
+      "equip": "Strap",
+      "file": "ais_08_calf.mp4",
+      "setup": "Seated on floor. Strap around ball of foot. Leg fully extended.",
+      "cues": [
+        "Pull toes actively toward your shin",
+        "Keep the knee straight — don't bend it",
+        "Breathe easy — don't yank the strap"
+      ]
+    },
+    {
+      "name": "Butterfly",
+      "equip": "Blocks",
+      "file": "ais_09_butterfly.mp4",
+      "setup": "Seated. Soles of feet together. Blocks under knees if needed.",
+      "cues": [
+        "Sit tall — don't round the lower back",
+        "Let elbows gently press knees down",
+        "Long exhale — feel the inner thighs open"
+      ]
+    }
+  ],
+  "smfr": [
+    {
+      "name": "Quads",
+      "equip": "Foam Roller",
+      "file": "smfr_01_quads.mp4",
+      "setup": "Face down. Roller under front of thigh. Prop on forearms for support.",
+      "cues": [
+        "Roll slowly — 1 inch per second",
+        "Pause and breathe into tender spots",
+        "Let your full bodyweight sink in"
+      ]
+    },
+    {
+      "name": "IT Band",
+      "equip": "Foam Roller",
+      "file": "smfr_02_itband.mp4",
+      "setup": "Side-lying. Roller on outer thigh. Top foot planted on floor for support.",
+      "cues": [
+        "Don't rush through it — slow is better",
+        "Stack hips vertically — don't roll forward",
+        "Breathe into the pressure and stay"
+      ]
+    },
+    {
+      "name": "Glutes / Piriformis",
+      "equip": "Lacrosse Ball",
+      "file": "smfr_03_glutes.mp4",
+      "setup": "Seated on ball. Cross ankle over opposite knee. Lean toward that side.",
+      "cues": [
+        "Find the tender spot — then stop and hold",
+        "Cross the ankle deeper to intensify",
+        "Long exhale to release the tension"
+      ]
+    },
+    {
+      "name": "Upper Back",
+      "equip": "Foam Roller",
+      "file": "smfr_04_upperback.mp4",
+      "setup": "On your back. Roller across shoulder blades. Hands interlaced behind head.",
+      "cues": [
+        "Let the chest open and drop toward the floor",
+        "Move one spinal segment at a time",
+        "Don't crunch — let gravity do the work"
+      ]
+    },
+    {
+      "name": "Calves",
+      "equip": "Foam Roller",
+      "file": "smfr_05_calves.mp4",
+      "setup": "Seated. Roller under lower leg. Hands on floor for support.",
+      "cues": [
+        "Point and flex the foot while rolling",
+        "Stack opposite leg on top to add pressure",
+        "Breathe steady — hold on tight spots"
+      ]
+    },
+    {
+      "name": "Plantar Fascia",
+      "equip": "Lacrosse Ball",
+      "file": "smfr_06_plantar.mp4",
+      "setup": "Standing. Ball under arch of one foot. Light bodyweight through it.",
+      "cues": [
+        "Roll heel to ball of foot slowly",
+        "Pause and breathe at the arch",
+        "Shift weight gradually — don't slam it"
+      ]
+    }
+  ]
+}
