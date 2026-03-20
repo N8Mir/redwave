@@ -1,10 +1,11 @@
 {
   "ais": [
     {
-      "name": "Supine Hamstring",
+      "note": "Stretch 1 of 9",
+      "name": "AIS Supine Hamstring Left",
       "equip": "Strap",
       "file": "ais_01_hamstring.mp4",
-      "setup": "Lie on your back. Loop strap around ball of foot. Leg straight toward ceiling.",
+      "setup": "Lie on your back. Loop strap around ball of Left foot. Leg straight toward ceiling.",
       "cues": [
         "Dorsiflex the foot — toes toward shin",
         "Keep the knee locked straight",
@@ -12,76 +13,83 @@
       ]
     },
     {
-      "name": "Adductor",
+      "note": "Stretch 2 of 9",
+      "name": "AIS Supine Hamstring Right",
       "equip": "Strap",
-      "file": "ais_02_adductor.mp4",
-      "setup": "Same position — leg crosses body toward opposite shoulder, strap in hand.",
+      "file": "ais_01_hamstring.mp4",
+      "setup": "Lie on your back. Loop strap around ball of Right foot. Leg straight toward ceiling.",
       "cues": [
-        "Toes pointed toward ceiling",
-        "Don't let the hip rotate or lift",
-        "Long slow exhale as you hold"
+        "Dorsiflex the foot — toes toward shin",
+        "Keep the knee locked straight",
+        "Exhale slowly on every hold"
       ]
     },
     {
-      "name": "Figure-4 Glute",
-      "equip": "Strap",
-      "file": "ais_03_figure4.mp4",
-      "setup": "On your back. Cross ankle over opposite knee. Thread strap around the thigh.",
+      "note": "Stretch 3 of 9",
+      "name": "AIS Supine Figure 4 Left",
+      "equip": "body",
+      "file": "ais_02_figure4.mp4",
+      "setup": "Lay on your back, cross left ankle over right knee.",
       "cues": [
-        "Press the knee away from your body",
-        "Keep your spine neutral — don't curl",
+        "Contract internal rotators to pull knee to chest",
+        "Use hand to push knee away",
+        "Hold for 2 seconds, release and repeat"
+      ]
+    },
+    {
+      "note": "Stretch 4 of 9",
+      "name": "AIS Supine Figure 4 Right",
+      "equip": "body",
+      "file": "ais_02_figure4.mp4",
+      "setup": "Lay on your back, cross right ankle over left knee.",
+      "cues": [
+        "Contract internal rotators to pull knee to chest",
+        "Use hand to push knee away",
+        "Hold for 2 seconds, release and repeat"
+      ]
+    },
+    {
+      "note": "Stretch 5 of 9",
+      "name": "AIS Quad and Hip Flexor Left",
+      "equip": "body",
+      "file": "quad_hip_flexor.mp4",
+      "setup": "In a lunge with Left knee on the floor.",
+      "cues": [
+        "Squeeze glute and push hips forward",
+        "Hold for 2 seconds and release",
         "Breathe deep into the hip"
       ]
     },
     {
-      "name": "Hip Flexor",
+      "note": "Stretch 6 of 9",
+      "name": "AIS Quad and Hip Flexor Right",
+      "equip": "body",
+      "file": "quad_hip_flexor.mp4",
+      "setup": "In a lunge with Right knee on the floor.",
+      "cues": [
+        "Squeeze glute and push hips forward",
+        "Hold for 2 seconds and release",
+        "Breathe deep into the hip"
+      ]
+    },
+    {
+      "note": "Stretch 7 of 9",
+      "name": "AIS Neck and Traps",
       "equip": "Strap",
-      "file": "ais_04_hipflexor.mp4",
-      "setup": "Half-kneeling. Back knee on ground, strap looped around back ankle.",
+      "file": "ais_07_neck_traps.mp4",
+      "setup": "Kneeling, hold strap behind back.",
       "cues": [
-        "Tuck the pelvis under — posteriorly",
-        "Don't lean forward at the torso",
-        "Squeeze the glute of the back leg"
+        "pull strap apart and shoulders down",
+        "push strap down while tucking chin to chest",
+        "hold and release"
       ]
     },
     {
-      "name": "Prone Quad",
-      "equip": "Strap",
-      "file": "ais_05_quad.mp4",
-      "setup": "Face down. Strap around ankle. Pull heel toward glute.",
-      "cues": [
-        "Keep both hip bones on the floor",
-        "Squeeze the glute of the working leg",
-        "Breathe steady — don't hold your breath"
-      ]
-    },
-    {
-      "name": "IT Band Crossover",
-      "equip": "Strap",
-      "file": "ais_06_itband.mp4",
-      "setup": "On your back. Leg crosses midline with slight internal rotation, strap on foot.",
-      "cues": [
-        "Keep the foot dorsiflexed",
-        "Let the hip follow the leg across",
-        "Slow exhale as you hold — no forcing"
-      ]
-    },
-    {
-      "name": "Standing Hamstring",
-      "equip": "Stall Bar",
-      "file": "ais_07_standham.mp4",
-      "setup": "Standing at stall bar. Heel elevated on a bar or bench, leg straight.",
-      "cues": [
-        "Hinge from the hip — not the waist",
-        "Keep your chest tall and open",
-        "Push the heel down lightly as you hold"
-      ]
-    },
-    {
-      "name": "Calf Seated",
+      "note": "Stretch 8 of 9",
+      "name": "AIS Overhead Extension",
       "equip": "Strap",
       "file": "ais_08_calf.mp4",
-      "setup": "Seated on floor. Strap around ball of foot. Leg fully extended.",
+      "setup": "With strap, bring arms straight overhead.",
       "cues": [
         "Pull toes actively toward your shin",
         "Keep the knee straight — don't bend it",
@@ -89,6 +97,7 @@
       ]
     },
     {
+      "note": "Stretch 9 of 9",
       "name": "Butterfly",
       "equip": "Blocks",
       "file": "ais_09_butterfly.mp4",
@@ -102,6 +111,7 @@
   ],
   "smfr": [
     {
+      "note": "SMFR 1 of 6",
       "name": "Quads",
       "equip": "Foam Roller",
       "file": "smfr_01_quads.mp4",
@@ -113,6 +123,7 @@
       ]
     },
     {
+      "note": "SMFR 2 of 6",
       "name": "IT Band",
       "equip": "Foam Roller",
       "file": "smfr_02_itband.mp4",
@@ -124,6 +135,7 @@
       ]
     },
     {
+      "note": "SMFR 3 of 6",
       "name": "Glutes / Piriformis",
       "equip": "Lacrosse Ball",
       "file": "smfr_03_glutes.mp4",
@@ -135,6 +147,7 @@
       ]
     },
     {
+      "note": "SMFR 4 of 6",
       "name": "Upper Back",
       "equip": "Foam Roller",
       "file": "smfr_04_upperback.mp4",
@@ -146,6 +159,7 @@
       ]
     },
     {
+      "note": "SMFR 5 of 6",
       "name": "Calves",
       "equip": "Foam Roller",
       "file": "smfr_05_calves.mp4",
@@ -157,6 +171,7 @@
       ]
     },
     {
+      "note": "SMFR 6 of 6",
       "name": "Plantar Fascia",
       "equip": "Lacrosse Ball",
       "file": "smfr_06_plantar.mp4",
